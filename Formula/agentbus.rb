@@ -5,13 +5,13 @@
 class Agentbus < Formula
   desc "Cross-vendor middleware framework for coding agents"
   homepage "https://github.com/staysup/agentbus"
-  version "0.6.14"
+  version "0.6.15"
   license "FSL-1.1-ALv2"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/StaysUp/agentbus/releases/download/v0.6.14/agentbus_0.6.14_darwin_amd64.tar.gz"
-      sha256 "e40648f506ebd3147c1163bdf8700829e4b31c0e60d5b769c4331013f9baad7b"
+      url "https://github.com/StaysUp/agentbus/releases/download/v0.6.15/agentbus_0.6.15_darwin_amd64.tar.gz"
+      sha256 "7f94c47779997edf9310fe4f644830b151cee56bdce60d982c0c0cf9264d9dab"
 
       define_method(:install) do
         bin.install "agentbus"
@@ -19,8 +19,8 @@ class Agentbus < Formula
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/StaysUp/agentbus/releases/download/v0.6.14/agentbus_0.6.14_darwin_arm64.tar.gz"
-      sha256 "4a6ed168462236cc2bb7a8a852733ed3fdcd79aa55064f8f14f0987deabd7cae"
+      url "https://github.com/StaysUp/agentbus/releases/download/v0.6.15/agentbus_0.6.15_darwin_arm64.tar.gz"
+      sha256 "816a18324de9a9f69cdefff88dd34cb1e798362bd079fbaed7df2b18c6e6acd8"
 
       define_method(:install) do
         bin.install "agentbus"
@@ -31,16 +31,16 @@ class Agentbus < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/StaysUp/agentbus/releases/download/v0.6.14/agentbus_0.6.14_linux_amd64.tar.gz"
-      sha256 "bc61e1fe802412bb31942b75ed82a1ff40998f0b8c3faa7a39922a1a9d9a00b3"
+      url "https://github.com/StaysUp/agentbus/releases/download/v0.6.15/agentbus_0.6.15_linux_amd64.tar.gz"
+      sha256 "949eb2dde135c5697cc9288d78549db7d512747447cd5b0f19650043f17feae2"
       define_method(:install) do
         bin.install "agentbus"
         libexec.install "libexec/agentbus-tools"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/StaysUp/agentbus/releases/download/v0.6.14/agentbus_0.6.14_linux_arm64.tar.gz"
-      sha256 "6272297057d393cb09efe6272420b8e66c5a2f1f5c0b0eb5a904b31a7dd477e2"
+      url "https://github.com/StaysUp/agentbus/releases/download/v0.6.15/agentbus_0.6.15_linux_arm64.tar.gz"
+      sha256 "207e52564cfe858840a82ccb4967fdd28026416bee08745c76543dbbcbe72d3f"
       define_method(:install) do
         bin.install "agentbus"
         libexec.install "libexec/agentbus-tools"
