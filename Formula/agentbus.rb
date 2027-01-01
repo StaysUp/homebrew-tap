@@ -5,21 +5,21 @@
 class Agentbus < Formula
   desc "Cross-vendor middleware framework for coding agents"
   homepage "https://github.com/staysup/agentbus"
-  version "0.8.0"
+  version "0.8.1"
   license "FSL-1.1-ALv2"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/StaysUp/agentbus/releases/download/v0.8.0/agentbus_0.8.0_darwin_amd64.tar.gz"
-      sha256 "0afd52321041bc5acc608cb0dd4a2b67cbee87038d339f505d4e6822deeca993"
+      url "https://github.com/StaysUp/agentbus/releases/download/v0.8.1/agentbus_0.8.1_darwin_amd64.tar.gz"
+      sha256 "7d3c58562ca5860be3d6107694d23e0ef3bd8e072e33d6747bd80ecb170fabea"
 
       define_method(:install) do
         bin.install "agentbus", "upgrade080"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/StaysUp/agentbus/releases/download/v0.8.0/agentbus_0.8.0_darwin_arm64.tar.gz"
-      sha256 "a732460b811563e0c93cabff357e2d7f4a115a8b0eae8d067d5efc21a0eefc85"
+      url "https://github.com/StaysUp/agentbus/releases/download/v0.8.1/agentbus_0.8.1_darwin_arm64.tar.gz"
+      sha256 "b847935e3565bbfa8a8c4aed2d4891e587904b469091e4b81adc72d2d797f011"
 
       define_method(:install) do
         bin.install "agentbus", "upgrade080"
@@ -29,15 +29,15 @@ class Agentbus < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/StaysUp/agentbus/releases/download/v0.8.0/agentbus_0.8.0_linux_amd64.tar.gz"
-      sha256 "731712729023626a4152128696dcce27f134ed0cb329132bc217d738b0f9b761"
+      url "https://github.com/StaysUp/agentbus/releases/download/v0.8.1/agentbus_0.8.1_linux_amd64.tar.gz"
+      sha256 "4dd62e86506032d15c09a401234e7d517230587a9c014f2e6da4ef7ba132b17a"
       define_method(:install) do
         bin.install "agentbus", "upgrade080"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/StaysUp/agentbus/releases/download/v0.8.0/agentbus_0.8.0_linux_arm64.tar.gz"
-      sha256 "47d82c78a947a15defbdeb20067738a2935bfbd13a77fd34d9f55458fe869864"
+      url "https://github.com/StaysUp/agentbus/releases/download/v0.8.1/agentbus_0.8.1_linux_arm64.tar.gz"
+      sha256 "3b051a5594030a036932ba2b169b7e0be040081c0522ebedebef72e3af98453f"
       define_method(:install) do
         bin.install "agentbus", "upgrade080"
       end
